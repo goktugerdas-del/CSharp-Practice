@@ -6,6 +6,7 @@ Small C# console programs I write while learning the language. The topics follow
 
 | Topic | Projects |
 |-------|----------|
+| `01-type-casting` | `TypeCasting` |
 
 ## How to run
 
