@@ -9,6 +9,12 @@ Small C# console programs I write while learning the language. The topics follow
 | `01-type-casting` | `TypeCasting` |
 | `02-conditions` | `Conditions` |
 | `03-loops` | `numGuessing`, `randomNum` |
+| `04-arrays` | `arraySlicing` |
+| `05-strings` | `string1`, `stringContains`, `stringMethods` |
+| `06-functions` | `Methods` |
+| `07-structs-and-classes` | `Classes`, `EncapsulationAndProperties`, `EnumExample` |
+| `08-collections` | `ListExample` |
+| `10-mini-projects` | `diceGame`, `gymMembership`, `primeNum` |
 
 ## How to run
 
