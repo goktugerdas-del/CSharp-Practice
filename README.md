@@ -8,6 +8,7 @@ Small C# console programs I write while learning the language. The topics follow
 |-------|----------|
 | `01-type-casting` | `TypeCasting` |
 | `02-conditions` | `Conditions` |
+| `03-loops` | `numGuessing`, `randomNum` |
 
 ## How to run
 
